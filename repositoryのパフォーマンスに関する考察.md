@@ -114,8 +114,6 @@ function App() {
 export default App;
 ```
 
-このコードでは、 `MockTaskRepository` への参照を `Context`に渡している。
-
+このコードでは、 `MockTaskRepository` への参照を `Context`に渡している。 
 `MockTaskRepository`から `App`のstateを変更できないので、re-renderingは起こらない。
-
 そのため、 **GlobalなfunctionalなContextはパフォーマンスへの影響はない**と考えられる。
